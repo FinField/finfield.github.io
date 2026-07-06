@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinField · the financial field</title>
+<meta name="description" content="FinField — p2p financial data for prediction competitions. Share signed, provenance-first datasets and signals peer-to-peer and feed tournaments like Numerai Signals and Numerai Crypto.">
+<style>
+  :root{
+    --bg:#0b0e14; --panel:#141a24; --panel2:#1a2230; --line:#26303f; --line2:#33425a;
+    --ink:#e9eef5; --dim:#8a99ad; --accent:#38d39f; --accent2:#7c8cff; --amber:#f4b41a;
+    --mono:ui-monospace,"SF Mono",Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:radial-gradient(1100px 640px at 78% -8%,#12251f 0%,var(--bg) 58%);
+    color:var(--ink);font:15px/1.6 -apple-system,"Segoe UI",system-ui,sans-serif;padding-bottom:5rem}
+  a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+  header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:1.5rem 2rem;border-bottom:1px solid var(--line)}
+  header .mark{color:var(--accent);font-weight:700;letter-spacing:.05em;font-size:1.3rem}
+  header .sub{color:var(--dim)}
+  header nav{margin-left:auto;display:flex;gap:1.1rem;font-size:.9rem}
+  main{padding:0 2rem;max-width:1100px}
+  .hero{margin:3rem 0 1rem}
+  .hero h1{font-size:2rem;line-height:1.25;max-width:44rem}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero p{color:var(--dim);max-width:42rem;margin-top:.9rem;font-size:1.05rem}
+  .cta{margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{display:inline-block;border-radius:9px;padding:.55rem 1.1rem;font-size:.95rem;border:1px solid var(--line2)}
+  .btn.primary{background:var(--accent);color:#08110d;font-weight:600;border-color:var(--accent)}
+  .btn.primary:hover{filter:brightness(1.1);text-decoration:none}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  .strip{font-family:var(--mono);font-size:.9rem;color:var(--accent);background:var(--panel);
+    border:1px solid var(--line);border-radius:8px;margin:2rem 0;padding:.7rem 1.1rem;display:flex;gap:1.8rem;flex-wrap:wrap}
+  .strip b{color:var(--ink)}
+  h2{font-size:.95rem;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);margin:2.6rem 0 1rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:11px;padding:16px 18px}
+  .card.alt{border-left-color:var(--accent2)}
+  .card h3{font-size:1.02rem;margin-bottom:6px}
+  .card p{color:var(--dim);font-size:.9rem}
+  .card .k{font-family:var(--mono);font-size:.78rem;color:var(--accent);letter-spacing:.04em}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px 18px;position:relative}
+  .step::before{counter-increment:s;content:counter(s);font-family:var(--mono);color:var(--accent);
+    font-size:1.4rem;font-weight:700;display:block;margin-bottom:.3rem}
+  .step h3{font-size:1rem;margin-bottom:4px}
+  .step p{color:var(--dim);font-size:.9rem}
+  .step code{font-family:var(--mono);font-size:.8rem;color:var(--accent2)}
+  .comp{display:flex;gap:.6rem;flex-wrap:wrap}
+  .pill{font-family:var(--mono);font-size:.82rem;border:1px solid var(--line2);border-radius:99px;
+    padding:.25rem .85rem;color:var(--ink);background:var(--panel)}
+  .pill .st{color:var(--dim)}
+  .pill.live{border-color:var(--accent)}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--amber);
+    border-radius:8px;padding:.8rem 1.1rem;color:var(--dim);font-size:.88rem;margin-top:2.4rem}
+  .note b{color:var(--amber)}
+  footer{margin:3.5rem 2rem 0;padding-top:1rem;border-top:1px solid var(--line);color:var(--dim);font-size:.84rem;max-width:1100px}
+  code{font-family:var(--mono)}
+  @media(max-width:640px){header,main,footer{padding-left:1rem;padding-right:1rem;margin-left:0;margin-right:0}}
+</style>
+</head>
+<body>
+<header>
+  <span class="mark">◆ FINFIELD</span>
+  <span class="sub">the financial field · p2p data for prediction competitions</span>
+  <nav>
+    <a href="https://github.com/FinField">org</a>
+    <a href="https://github.com/FinField/finfield">repo</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Share financial data <em>peer-to-peer</em> and feed prediction tournaments — no central data broker.</h1>
+    <p>FinField is an open field for provenance-first financial facts: fundamentals, prices, signals,
+    targets and eras for 20,000+ listed companies and crypto assets. Publish once, signed and
+    content-addressed; peers replicate it over the knitweb network and export it submit-ready for
+    competitions like Numerai Signals and Numerai Crypto.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/FinField/finfield">Get started on GitHub</a>
+      <a class="btn" href="#how">How it works</a>
+    </div>
+  </section>
+
+  <div class="strip">
+    <span>records: <b>signed &amp; CID-addressed</b></span>
+    <span>network: <b>knitweb p2p</b></span>
+    <span>exports: <b>tournament-ready</b></span>
+    <span>status: <b>bootstrapping</b></span>
+  </div>
+
+  <h2 id="how">How it works</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>Publish a dataset</h3>
+      <p>Package your data — fundamentals, price history, alt-data signals, or engineered features —
+      as a signed, content-addressed record with a declared license and provenance chain.
+      Same record, same <code>CID</code>, everywhere.</p>
+    </div>
+    <div class="step">
+      <h3>Peers replicate it</h3>
+      <p>Other participants subscribe to the FinField knitweb and pull the records they want,
+      directly from peers. Signatures and CIDs make tampering detectable; nobody sits in the middle.</p>
+    </div>
+    <div class="step">
+      <h3>Export &amp; compete</h3>
+      <p>Turn any combination of records into a submit-ready frame for your tournament of choice —
+      ticker-mapped, era-aligned, point-in-time clean — and keep the full provenance trail of what
+      went into your model.</p>
+    </div>
+  </div>
+
+  <h2>Competitions</h2>
+  <div class="comp">
+    <span class="pill live">Numerai Signals <span class="st">· target</span></span>
+    <span class="pill live">Numerai Crypto <span class="st">· target</span></span>
+    <span class="pill">CrunchDAO <span class="st">· planned</span></span>
+    <span class="pill">Kaggle finance <span class="st">· planned</span></span>
+    <span class="pill">your tournament <span class="st">· open a PR</span></span>
+  </div>
+
+  <h2>What lives in the field</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="k">FACTS</span>
+      <h3>Fundamentals &amp; reference</h3>
+      <p>Balance-sheet and income facts, corporate actions, identifiers and ticker maps for
+      20,000+ listed companies — provenance-first, every fact traceable to its source.</p>
+    </div>
+    <div class="card">
+      <span class="k">SERIES</span>
+      <h3>Prices &amp; market data</h3>
+      <p>End-of-day and periodic price series for equities and crypto, point-in-time stamped so
+      backtests can't peek into the future.</p>
+    </div>
+    <div class="card">
+      <span class="k">SIGNALS</span>
+      <h3>Features &amp; signals</h3>
+      <p>Engineered features and alternative-data signals contributed by participants — shareable,
+      licensable, and attributable to their author by signature.</p>
+    </div>
+    <div class="card">
+      <span class="k">TARGETS</span>
+      <h3>Targets &amp; eras</h3>
+      <p>Tournament-aligned target definitions and era calendars, so a dataset pulled from the
+      field lines up with the competition you're entering.</p>
+    </div>
+  </div>
+
+  <h2>Why p2p</h2>
+  <div class="grid">
+    <div class="card alt">
+      <h3>No gatekeeper</h3>
+      <p>Data brokers charge rent and decide who gets access. In FinField, publishers set the terms
+      and peers exchange directly.</p>
+    </div>
+    <div class="card alt">
+      <h3>Provenance beats trust</h3>
+      <p>Every record is signed and content-addressed. You don't have to trust a vendor's pipeline —
+      you can verify the chain from source to submission.</p>
+    </div>
+    <div class="card alt">
+      <h3>Contributors get credit</h3>
+      <p>Signals carry their author's signature. Useful data builds a verifiable track record, the
+      same way good predictions do.</p>
+    </div>
+  </div>
+
+  <div class="note"><b>Share responsibly.</b> Only publish data you have the right to redistribute.
+  Records declare a license, and the field is for lawful, licensed data — not for leaking
+  proprietary feeds or inside information.</div>
+</main>
+
+<footer>
+  <b>FinField</b> is a domain field in the KnitWeb hub-and-fields ecosystem, alongside
+  <a href="https://chemfield.github.io">ChemField</a> and <a href="https://githfield.github.io">GithField</a>.
+  Built on the Knitweb primitive: signed records, deterministic CIDs, peer replication.
+  · <a href="https://github.com/FinField">github.com/FinField</a>
+</footer>
+</body>
+</html>

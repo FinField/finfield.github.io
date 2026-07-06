@@ -66,7 +66,7 @@
   <span class="sub">the financial field · p2p data for prediction competitions</span>
   <nav>
     <a href="https://github.com/FinField">org</a>
-    <a href="https://github.com/FinField/finfield">repo</a>
+    <a href="#modules">modules</a>
   </nav>
 </header>
 
@@ -78,7 +78,7 @@
     content-addressed; peers replicate it over the knitweb network and export it submit-ready for
     competitions like Numerai Signals and Numerai Crypto.</p>
     <div class="cta">
-      <a class="btn primary" href="https://github.com/FinField/finfield">Get started on GitHub</a>
+      <a class="btn primary" href="https://github.com/FinField/facts">Get started on GitHub</a>
       <a class="btn" href="#how">How it works</a>
     </div>
   </section>
@@ -145,6 +145,47 @@
       <h3>Targets &amp; eras</h3>
       <p>Tournament-aligned target definitions and era calendars, so a dataset pulled from the
       field lines up with the competition you're entering.</p>
+    </div>
+  </div>
+
+  <h2 id="modules">Modules</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="k">MODEL</span>
+      <h3><a href="https://github.com/FinField/facts">facts</a></h3>
+      <p>The data model: scaled-integer FinFacts (never floats), deterministic CIDs, the
+      20,000+ company universe, and exact derived metrics with provenance chains.</p>
+    </div>
+    <div class="card">
+      <span class="k">INGEST</span>
+      <h3><a href="https://github.com/FinField/scrapers">scrapers</a></h3>
+      <p>Ready-to-run, pure-Python scrapers: SEC EDGAR fundamentals, Stooq equity prices,
+      CoinGecko crypto — each normalizing into signed-ready FinFacts.</p>
+    </div>
+    <div class="card">
+      <span class="k">P2P</span>
+      <h3><a href="https://github.com/FinField/knit">knit</a></h3>
+      <p>The FinField knitweb plugin: knit your own data in with your own key, and vote on
+      what is factually correct — pulse polls for exact facts, vank consensus for
+      float-natured values.</p>
+    </div>
+    <div class="card">
+      <span class="k">DEPLOY</span>
+      <h3><a href="https://github.com/FinField/agents">agents</a></h3>
+      <p>The 5mart.ml/finfield deployment: every scraper runs as an agent with its own key,
+      knitting fresh facts into the field on a schedule.</p>
+    </div>
+    <div class="card alt">
+      <span class="k">COMPETE</span>
+      <h3><a href="https://github.com/FinField/signals">signals</a></h3>
+      <p>Numerai Signals features from field data — exact-math momentum, volatility and
+      fundamentals, exported as a submit-ready prediction file.</p>
+    </div>
+    <div class="card alt">
+      <span class="k">COMPETE</span>
+      <h3><a href="https://github.com/FinField/crypto">crypto</a></h3>
+      <p>Numerai Crypto features from vank-consensus crypto prices, exported in the
+      tournament's submission format.</p>
     </div>
   </div>
 
